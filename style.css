@@ -1,0 +1,193 @@
+   *{  
+        margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+        font-family: Arial, sans-serif;
+        min-height: 100vh;
+
+         background-image:
+        linear-gradient(rgba(5, 45, 48, 0.45), rgba(5, 45, 48, 0.45)),
+        url("background.png");
+
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed;
+            color: white;
+    }
+
+    header{
+        height: 80px;
+        justify-content: space-between;
+        align-items: center;
+        display: flex;
+        padding: 0 10%;
+        background: rgba(10, 50, 53, 0.65);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+
+    }
+
+    .logo{
+        font-size: 23px;
+        font-weight: bold;
+    }
+   
+    nav a{
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 20px;
+    }
+
+    nav a:hover {
+       text-decoration: underline;
+    }
+
+
+   .container{
+       width: 100%;
+       max-width: 1200px;
+       margin: 50px auto;
+       padding: 20px 25px;
+       background-color: rgba(25, 70, 72, 0.70);
+      
+   }
+
+   .hero{
+    height: 120px;
+    padding: 12px 20px;
+    border-radius: 8px;
+        background: linear-gradient(
+        110deg,
+        rgba(250, 252, 250, 0.97),
+        rgba(220, 230, 232, 0.95)
+    );
+    color: #111;
+    margin-bottom: 15px;
+
+   }
+
+   .hero h1{
+      font-family: Georgia, serif;
+      font-size: 30px;
+      font-weight: normal;
+      color: #695b3c;
+      margin-bottom: 6px;
+   }
+
+   .hero p{
+      font-size: 16px;
+      margin-bottom: 12px;
+   }
+
+   .hero button{
+      border: none;
+      padding: 7px 14px;
+      border-radius: 6px ;
+       background: linear-gradient(
+        #f47c63,
+        #d64b35
+     );
+      color: white;
+      font-size: 14px;
+   }
+
+    .hero button:hover {
+       background: #c93e2a;
+    }
+    
+    .social-grid{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 13px;
+    }
+
+    .social-card{
+      height: 97px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      font-size: 17px;
+    }
+
+    .social-card:hover {
+      transform: translateY(-4px) scale(1.02);
+    }
+
+    .icon{
+        font-size: 40px;
+        font-weight: bold;
+        margin-bottom: 3px;
+    }
+
+    .facebook {
+      background: linear-gradient(
+          120deg,
+          #243b8f,
+          #51c5e8
+        );
+    }
+
+    .instagram {
+       background: linear-gradient(
+          135deg,
+          #833ab4,
+          #fd1d1d,
+          #fcb045
+        );
+    }
+
+    .youtube {
+       background: #ff0808;
+    }
+
+    .x {
+      background: #171717;
+    }
+
+    .linkedin {
+       background: #087db8;
+    }
+
+    .whatsapp {
+       background: #24963f;
+    }
+
+   .tiktok {
+      background: #000000;
+    }
+
+    .pinterest {
+       background: #d42c2c;
+       color: #fdf4f4;
+    }
+
+    .reddit {
+       background: #ff4b0b;
+    }
+
+   .discord {
+      background: #5865df;
+    }
+
+    .twitch {
+       background: #9146e8;
+    }
+
+    .snapchat {
+       background: #fcf054;
+       color: #111;
+    }
+
+    footer {
+      margin-top: 24px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.5);
+      text-align: center;
+      font-size: 12px;
+    }
